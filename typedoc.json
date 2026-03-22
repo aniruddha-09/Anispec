@@ -1,0 +1,16 @@
+{
+  "entryPointStrategy": "expand",
+  "entryPoints": ["./src/index.ts"],
+  "out": "./docs",
+  "name": "@schema-safe/core",
+  "includeVersion": true,
+  "readme": "./README.md",
+  "excludePrivate": true,
+  "excludeProtected": true,
+  "excludeInternal": true,
+  "categorizeByGroup": true,
+  "plugin": [],
+  "navigationLinks": {
+    "GitHub": "https://github.com/your-username/ts-schema-validator"
+  }
+}
