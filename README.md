@@ -1,7 +1,7 @@
 # Anispec
 
-[![CI](https://github.com/ani-coder01/Anispec/actions/workflows/ci.yml/badge.svg)](https://github.com/ani-coder01/Anispec/actions/workflows/ci.yml)
-[![Coverage](https://img.shields.io/badge/coverage-100%25-brightgreen)](https://github.com/ani-coder01/Anispec)
+[![CI](https://github.com/aniruddha-09/Anispec/actions/workflows/ci.yml/badge.svg)](https://github.com/aniruddha-09/Anispec/actions/workflows/ci.yml)
+[![Coverage](./badges/coverage.svg)](https://github.com/aniruddha-09/Anispec/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/anispec)](https://www.npmjs.com/package/anispec)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.4-blue)](https://www.typescriptlang.org/)
@@ -245,7 +245,7 @@ npm run release          # Builds → publishes to npm
 ## Development
 
 ```bash
-git clone https://github.com/ani-coder01/Anispec.git
+git clone https://github.com/aniruddha-09/Anispec.git
 cd Anispec
 npm install
 
@@ -287,4 +287,4 @@ tests/
 
 ## License
 
-[MIT](./LICENSE) © ani-coder01
+[MIT](./LICENSE) © aniruddha-09
