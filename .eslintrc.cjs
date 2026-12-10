@@ -3,7 +3,9 @@ module.exports = {
   root: true,
   parser: '@typescript-eslint/parser',
   parserOptions: {
-    project: './tsconfig.json',
+    // tsconfig.json is the library build (src only). This project also
+    // includes tests and tooling configs so type-aware rules can parse them.
+    project: './tsconfig.eslint.json',
     tsconfigRootDir: __dirname,
     sourceType: 'module',
   },

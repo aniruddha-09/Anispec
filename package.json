@@ -2,7 +2,7 @@
   "name": "anispec",
   "version": "1.0.0",
   "description": "A zero-dependency, type-safe schema validation library for TypeScript.",
-  "author": "ani-coder01",
+  "author": "aniruddha-09",
   "license": "MIT",
   "type": "module",
   "keywords": [
@@ -14,12 +14,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/ani-coder01/Anispec.git"
+    "url": "https://github.com/aniruddha-09/Anispec.git"
   },
   "bugs": {
-    "url": "https://github.com/ani-coder01/Anispec/issues"
+    "url": "https://github.com/aniruddha-09/Anispec/issues"
   },
-  "homepage": "https://github.com/ani-coder01/Anispec#readme",
+  "homepage": "https://github.com/aniruddha-09/Anispec#readme",
   "exports": {
     ".": {
       "import": "./dist/index.mjs",
@@ -41,6 +41,7 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage",
+    "coverage:badge": "node scripts/sync-coverage-badge.mjs",
     "lint": "eslint . --ext .ts --max-warnings 0",
     "lint:fix": "eslint . --ext .ts --fix",
     "format": "prettier --write \"src/**/*.ts\" \"tests/**/*.ts\"",
